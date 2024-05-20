@@ -4,4 +4,4 @@ As much content as possible should be in the [main wiki](https://github.com/cobb
 
 ### Table of Contents
 
-- [Testing](./testing)
+- [Testing](./Testing)
