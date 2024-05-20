@@ -30,4 +30,10 @@ cobbler file add --name=testfile --path=/root/testfile --owner=root --group=root
 To create new unit tests please use a combination of the following things:
 
 - `./scripts/generate-fixture-xml.sh <fixture name>`
-- `curl -XPOST -d '' http://localhost:25151/` (inside the container)
+- `curl -XPOST -d '<XML content>' http://localhost:25151/` (inside the container)
+
+### Getting the initial login token
+
+```
+curl -XPOST -d '<methodCall><methodName>login</methodName><params><param><value><string>cobbler</string></value></param><param><value><string>cobbler</string></value></param></params></methodCall>' http://localhost:25151/
+```
